@@ -43,7 +43,7 @@ Designed as a **Progressive Web App (PWA)**, this application runs completely cl
 1. Ensure you have the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) installed.
 2. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/SecurePasswordGenerator.git
+   git clone https://github.com/dildasoftware/SecurePasswordGenerator.git
    ```
 3. Navigate to the project folder:
    ```bash
